@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: 70px 1fr 70px;
+    gap: 20px;
+}
+
+header, footer{
+    background-color: #1f1f1f;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 60px;
+}
+
+main{
+    width: 1100px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.posts {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+
+.post {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 10px;
+    width: 330px;
+    border: 1px solid lightgray;
+
+
+}
+
+
+.post img{
+    width: 328px;
+    height: 120px;
+    object-fit: cover;
+    object-position: center center;
+    margin: -20px -10px;
+    margin-bottom: 0px;
+}
